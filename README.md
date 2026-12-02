@@ -12,7 +12,9 @@ Imported from [Gitm3h/Mahmoud.github.io](https://github.com/Gitm3h/Mahmoud.githu
 
 ![Portfolio desktop screenshot](docs/screenshots/desktop.png)
 
-Mobile screenshot: [docs/screenshots/mobile.png](docs/screenshots/mobile.png). The 390px layout is now checked and has no horizontal overflow.
+Mobile screenshot: [docs/screenshots/mobile.png](docs/screenshots/mobile.png). The 390px layout is checked and has no horizontal overflow.
+
+More captures: [full pages, section views, and German pages](docs/screenshots/GALLERY.md).
 
 ## Stack
 

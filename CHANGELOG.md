@@ -22,6 +22,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - Enabled GitHub Pages from the `main` branch root.
 - Added `sitemap.xml` and a `Sitemap:` line in `robots.txt` for the confirmed public URL.
 - Registered the live demo URL in the hub `projects.json` registry and regenerated `PROJECTS.md`.
+- Added full-page and section screenshots of the live site for English and German, desktop and mobile.
+- Added `docs/screenshots/GALLERY.md` and linked it from the README and screenshot notes.
 - Skip link, image alternative texts, labelled social links, and `rel="noopener"` on external links.
 - Visible focus styles and semantic section and job markup.
 

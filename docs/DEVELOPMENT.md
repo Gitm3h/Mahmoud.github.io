@@ -50,6 +50,7 @@ Open `http://localhost:8000/en/` or `http://localhost:8000/de/`.
 | 2026-12-02 | Added the publish rule to project agent instructions. | Push policy and helper script documented in the hub. |
 | 2026-12-02 | Enabled GitHub Pages from `main`, added a Live demo link to the README, and added `sitemap.xml` plus its `robots.txt` line. | Pages API reports `status=built`; `/`, `/en/`, `/de/`, `/404.html`, and `/robots.txt` return 200 at `https://gitm3h.github.io/Mahmoud.github.io/`. |
 | 2026-12-02 | Registered the verified live demo URL in the hub `projects.json` and regenerated `PROJECTS.md`. | Hub index lists the portfolio demo link; standards audit reports `PASS`, 0 failures, 0 warnings. |
+| 2026-12-02 | Captured full-page and section screenshots of the live English and German site at desktop and mobile widths; added the screenshot gallery. | Captures from `https://gitm3h.github.io/Mahmoud.github.io/` at 1440x900 and 390x844; desktop full page is 1425x5008, mobile full page is 390x7731, and section scroll positions were 815, 1423, 2352, and 3835. |
 
 ## Errors and fixes
 
@@ -59,17 +60,28 @@ Open `http://localhost:8000/en/` or `http://localhost:8000/de/`.
 | 2026-12-02 | `Die Datei "...\Test-ProjectStandards.ps1" ist nicht digital signiert.` | PowerShell execution policy blocked the unsigned hub audit script. | Ran it through `powershell -NoProfile -ExecutionPolicy Bypass -File`. | Audit reports `PASS`, 1 project passed, 0 failed, 0 warnings. |
 | 2026-12-02 | `Check failed: . : Zugriff verweigert (0x5)` from Edge and `crash server failed to launch, self-terminating` from Chrome; no screenshot file was written. | The file sandbox blocked browser crash-reporter child processes. | Reran the browser with full access and captured through the DevTools protocol with `Emulation.setDeviceMetricsOverride`. | Both screenshots written with current timestamps; mobile reports `innerWidth` 390 and `scrollWidth` 390. |
 | 2026-12-02 | `404.html missing file /styles/styles.css` in the local-reference check. | The not-found page used root-absolute paths, which break under a GitHub Pages project URL. | Changed the stylesheet, favicon, and language links to relative paths. | Local-reference check reports `PASS local references and ids in 4 pages`. |
+| 2026-12-02 | First section captures repeated the hero; the section images were byte-identical. | CSS smooth scrolling had not finished, and the scroll helper did not check the `Runtime.evaluate` result. | Set `scrollBehavior = 'auto'`, scrolled to the element offset, returned `scrollY`, and waited 2 seconds. | Section captures differ; `scrollY` was 815 for about, 1423 for experience, 2352 for education, and 3835 for projects. |
 
 No application runtime errors are recorded.
 
 ## Screenshots
 
-Current screenshots live in [`screenshots/`](screenshots/).
+Current screenshots live in [`screenshots/`](screenshots/). View all captures in [`screenshots/GALLERY.md`](screenshots/GALLERY.md).
 
 | Screenshot | What it shows | Date |
 | --- | --- | --- |
 | `screenshots/desktop.png` | English home page at 1440x900 after the responsive redesign. | 2026-12-02 |
+| `screenshots/desktop-full.png` | Full English page at 1425x5008. | 2026-12-02 |
+| `screenshots/desktop-about.png` | English about section at 1440x900. | 2026-12-02 |
+| `screenshots/desktop-experience.png` | English experience section at 1440x900. | 2026-12-02 |
+| `screenshots/desktop-education.png` | English education section at 1440x900. | 2026-12-02 |
+| `screenshots/desktop-projects.png` | English projects and contact at 1440x900. | 2026-12-02 |
 | `screenshots/mobile.png` | English home page at 390x844. No horizontal overflow. | 2026-12-02 |
+| `screenshots/mobile-full.png` | Full English mobile page at 390x7731. | 2026-12-02 |
+| `screenshots/mobile-experience.png` | English mobile experience section at 390x844. | 2026-12-02 |
+| `screenshots/mobile-education.png` | English mobile education section at 390x844. | 2026-12-02 |
+| `screenshots/german-desktop.png` | German home page at 1440x900. | 2026-12-02 |
+| `screenshots/german-mobile.png` | German home page at 390x844. | 2026-12-02 |
 
 ## Deployment
 
