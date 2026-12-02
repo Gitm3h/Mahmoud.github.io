@@ -49,6 +49,7 @@ Open `http://localhost:8000/en/` or `http://localhost:8000/de/`.
 | 2026-12-02 | Refreshed README, changelog, screenshot notes, and this log; ran the hub audit. | Audit reports `PASS`, 1 project passed, 0 failed, 0 warnings. |
 | 2026-12-02 | Added the publish rule to project agent instructions. | Push policy and helper script documented in the hub. |
 | 2026-12-02 | Enabled GitHub Pages from `main`, added a Live demo link to the README, and added `sitemap.xml` plus its `robots.txt` line. | Pages API reports `status=built`; `/`, `/en/`, `/de/`, `/404.html`, and `/robots.txt` return 200 at `https://gitm3h.github.io/Mahmoud.github.io/`. |
+| 2026-12-02 | Registered the verified live demo URL in the hub `projects.json` and regenerated `PROJECTS.md`. | Hub index lists the portfolio demo link; standards audit reports `PASS`, 0 failures, 0 warnings. |
 
 ## Errors and fixes
 

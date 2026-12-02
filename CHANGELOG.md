@@ -21,6 +21,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - Added a verified Live demo link in the README for `https://gitm3h.github.io/Mahmoud.github.io/`.
 - Enabled GitHub Pages from the `main` branch root.
 - Added `sitemap.xml` and a `Sitemap:` line in `robots.txt` for the confirmed public URL.
+- Registered the live demo URL in the hub `projects.json` registry and regenerated `PROJECTS.md`.
 - Skip link, image alternative texts, labelled social links, and `rel="noopener"` on external links.
 - Visible focus styles and semantic section and job markup.
 
