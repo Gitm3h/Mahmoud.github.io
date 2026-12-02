@@ -4,6 +4,10 @@ Bilingual personal portfolio for Mahmoud El Mekdad. Static HTML and CSS with Eng
 
 Imported from [Gitm3h/Mahmoud.github.io](https://github.com/Gitm3h/Mahmoud.github.io) on 2026-12-02.
 
+## Live demo
+
+[Open the live portfolio](https://gitm3h.github.io/Mahmoud.github.io/)
+
 ## Screenshot
 
 ![Portfolio desktop screenshot](docs/screenshots/desktop.png)
@@ -26,7 +30,7 @@ No build step, framework, or package manager. Fonts use the system UI stack, so 
 - `/de/`: German portfolio.
 - `/404.html`: bilingual not-found page.
 
-`robots.txt`, `.nojekyll`, and an SVG favicon are included. The site uses relative paths, so it works from a GitHub Pages project URL as well as a domain root.
+`robots.txt`, `sitemap.xml`, `.nojekyll`, and an SVG favicon are included. The site uses relative paths, so it works from a GitHub Pages project URL as well as a domain root.
 
 ## Features
 
@@ -69,11 +73,11 @@ Check:
 
 ## Deploy
 
-GitHub Pages is not configured. The GitHub Pages API returned `404` for this repository on 2026-12-02.
+GitHub Pages is enabled from the `main` branch root. The site is live at [https://gitm3h.github.io/Mahmoud.github.io/](https://gitm3h.github.io/Mahmoud.github.io/). The confirmed URL is also listed in the [development log](docs/DEVELOPMENT.md#deployment).
 
-The site is static. When deployment is required, enable GitHub Pages from the `main` branch root, or deploy the folder to another static host. Record the confirmed URL here after verification. A sitemap needs that confirmed absolute URL and is intentionally not committed before then.
+The site is static. Pushing to `main` triggers a new Pages build. The relative paths, `404.html`, and `sitemap.xml` use the project-site URL.
 
-Do not claim a live URL until Pages or another host confirms it.
+Do not claim a different URL until another host confirms it.
 
 ## License
 
@@ -81,4 +85,4 @@ Site code and design are released under the [MIT License](LICENSE). Personal tex
 
 ## Status
 
-Active. Updated on 2026-12-02 with a responsive redesign, real German content, working language switch, and standard site files.
+Active. Updated on 2026-12-02 with a responsive redesign, real German content, working language switch, standard site files, and a live GitHub Pages deployment.

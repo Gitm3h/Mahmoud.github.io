@@ -48,6 +48,7 @@ Open `http://localhost:8000/en/` or `http://localhost:8000/de/`.
 | 2026-12-02 | Added `404.html`, `robots.txt`, `.nojekyll`, `img/favicon.svg`, `LICENSE`, accessibility improvements, and refreshed screenshots. | `404.html` and `robots.txt` return 200 from the local server; full-page captures show loaded certificate images. |
 | 2026-12-02 | Refreshed README, changelog, screenshot notes, and this log; ran the hub audit. | Audit reports `PASS`, 1 project passed, 0 failed, 0 warnings. |
 | 2026-12-02 | Added the publish rule to project agent instructions. | Push policy and helper script documented in the hub. |
+| 2026-12-02 | Enabled GitHub Pages from `main`, added a Live demo link to the README, and added `sitemap.xml` plus its `robots.txt` line. | Pages API reports `status=built`; `/`, `/en/`, `/de/`, `/404.html`, and `/robots.txt` return 200 at `https://gitm3h.github.io/Mahmoud.github.io/`. |
 
 ## Errors and fixes
 
@@ -71,15 +72,16 @@ Current screenshots live in [`screenshots/`](screenshots/).
 
 ## Deployment
 
-GitHub Pages is not configured. The GitHub Pages API returned `404` for this repository on 2026-12-02.
+GitHub Pages is enabled from the `main` branch root. The Pages API reports `status=built`.
 
-The site is static. When deployment is required, enable GitHub Pages from the `main` branch root, or deploy the folder to another static host. The relative paths and `404.html` support a project-site URL. Record the confirmed URL here after verification.
+Confirmed live URL: [https://gitm3h.github.io/Mahmoud.github.io/](https://gitm3h.github.io/Mahmoud.github.io/)
 
-A `sitemap.xml` is not committed because it needs the confirmed absolute public URL. Add it together with the URL and a `Sitemap:` line in `robots.txt` after deployment.
+Verified on 2026-12-02: `/`, `/en/`, `/de/`, `/404.html`, and `/robots.txt` return HTTP 200. Pushing to `main` starts a new Pages build.
+
+`robots.txt` points to `sitemap.xml`, which lists the language chooser and both language pages with the confirmed absolute URL. Update the sitemap and the `lastmod` dates when page URLs or content change substantially.
 
 ## Known issues and next steps
 
-- GitHub Pages is not enabled, so there is no confirmed public URL and no sitemap yet.
 - External Dropbox and document links need a manual check. The local file, anchor, and duplicate-id check passes.
 - Several legacy images in `img/` are unused (`sample2.jpg`, `sample3.jpg`, `FB_IMG_1580937030480.jpg`, `IMG_20221114_094300.jpg`, `Pixelsunset.jpeg`, and `img/Test/`).
 - The repository has no book list content, so the "Books I've read" navigation link was removed. Add the section and link back when a list exists.

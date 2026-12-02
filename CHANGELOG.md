@@ -18,6 +18,9 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - Working language switch between English and German.
 - Bilingual `404.html`, `robots.txt`, `.nojekyll`, and an SVG favicon.
 - MIT `LICENSE`.
+- Added a verified Live demo link in the README for `https://gitm3h.github.io/Mahmoud.github.io/`.
+- Enabled GitHub Pages from the `main` branch root.
+- Added `sitemap.xml` and a `Sitemap:` line in `robots.txt` for the confirmed public URL.
 - Skip link, image alternative texts, labelled social links, and `rel="noopener"` on external links.
 - Visible focus styles and semantic section and job markup.
 
@@ -42,6 +45,5 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Known issues
 
-- GitHub Pages is not enabled, so there is no confirmed public URL or sitemap yet.
 - The Dropbox resume link and document assets still need a manual link check.
 - Several legacy images in `img/` are unused.

@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-# Add a Sitemap line after the site has a confirmed public URL.
+Sitemap: https://gitm3h.github.io/Mahmoud.github.io/sitemap.xml
